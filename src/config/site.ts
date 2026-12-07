@@ -35,7 +35,7 @@ export const site = {
   city: "الإسكندرية",
   district: "العجمي — البيطاش",
   address:
-    "شارع العنبي أمام شركة المياه، العجمي، البيطاش، محافظة الإسكندرية، مصر",
+    "العجمي البيطاش، أمام شركة المياه، محافظة الإسكندرية، مصر",
   landmark: "أمام شركة توزيع مياه الشرب — البيطاش",
   areas: ["البيطاش", "العجمي", "الهانوفيل", "أبو يوسف", "المكس", "الورديان"],
   areasNote: "وكافة أحياء الإسكندرية",
@@ -58,10 +58,10 @@ export const site = {
       id: "secondary",
       label: "الرقم الإضافي",
       badge: "اتصال + واتساب",
-      number: "01200148330",
-      intl: "+201200148330",
-      tel: "tel:+201200148330",
-      whatsapp: "https://wa.me/201200148330",
+      number: "01149849518",
+      intl: "+201149849518",
+      tel: "tel:+201149849518",
+      whatsapp: "https://wa.me/201149849518",
     },
   ],
   // بيانات الموقع الموثقة على خرائط جوجل
@@ -91,7 +91,7 @@ export const site = {
     youtubeHandle: "@ashrafmahros-s3v",
   },
   // رابط الموقع بعد النشر على Vercel (يُستخدم في السيو وخريطة الموقع)
-  url: "https://alfath-center.vercel.app",
+  url: "https://al-fath-center.vercel.app",
   // الصورة الحقيقية للمهندس أشرف محروس (تُعرض في الواجهة الرئيسية Hero فقط)
   engineerPhoto: "/images/engineer-ashraf.jpg",
 };
@@ -173,7 +173,7 @@ export const socialMedia: SocialLink[] = [
     id: "whatsapp-secondary",
     platform: "whatsapp",
     name: "واتساب المركز (إضافي)",
-    subtitle: "01200148330",
+    subtitle: "01149849518",
     url: waLink(genericWaMessage, 1),
     verified: true,
   },
